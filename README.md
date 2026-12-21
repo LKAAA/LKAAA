@@ -54,6 +54,15 @@ Currently working toward a career in **video game development** while continuing
 
 ## 🎮 Featured Projects
 
+### [Game of Territory](https://github.com/LKAAA/GameOfTerritory)
+
+**Unreal Engine 5 | Blueprints | Git | Individual Project**
+
+A dark fantasy, story-driven game centered around an in-world tabletop strategy game.
+
+- Developing a modular architecture that separates game rules, card definitions, and narrative scripting from core gameplay logic.
+- Exploring data-driven systems to make new cards, encounters, and dialogue sequences easier to expand and maintain.
+
 ### [A Blacksmith's Tale](https://github.com/LKAAA/A-Blacksmith-s-Tale)
 
 **Godot | GDScript | Git | Individual Project**
@@ -65,14 +74,6 @@ A medieval fantasy blacksmithing RPG and life simulator focused on modular gamep
 - Designed conditional NPC schedules and branching dialogue driven by dynamic world variables, including time, weather, and friendship levels.
 - Implemented persistent world-state serialization.
 
-### [Game of Territory](https://github.com/LKAAA/GameOfTerritory)
-
-**Unreal Engine 5 | Blueprints | Git | Individual Project**
-
-A dark fantasy, story-driven game centered around an in-world tabletop strategy game.
-
-- Developing a modular architecture that separates game rules, card definitions, and narrative scripting from core gameplay logic.
-- Exploring data-driven systems to make new cards, encounters, and dialogue sequences easier to expand and maintain.
 
 ### [Enter the Drag-Inn](https://github.com/EthanTBF/EnterTheDrag-Inn)
 
