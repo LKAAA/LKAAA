@@ -5,7 +5,7 @@
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LKAAA&repo=LKAAA%2FTextBasedAdventureGame&description_lines_count=3&disable_animations=false&theme=dark_github_repocard)](https://github.com/LKAAA/TextBasedAdventureGame)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LKAAA&repo=EthanTBF%2FEnterTheDrag-Inn&description_lines_count=3&disable_animations=false&theme=dark_github_repocard)](https://github.com/EthanTBF/EnterTheDrag-Inn)
 
-# Hey, I'm Hayes Bridges! 👋
+# Hey, I'm Hayes Bridges!
 
 **Computer Science & Japanese Studies Student | Game Developer | Gameplay Programmer**
 
