@@ -1,4 +1,9 @@
-## Hi there 👋
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LKAAA&repo=LKAAA%2FA-Blacksmith-s-Tale&show_owner=true&description_lines_count=3&disable_animations=false&theme=dark_github_repocard)](https://github.com/LKAAA/A-Blacksmith-s-Tale)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LKAAA&repo=LKAAA%2FGameOfTerritory&show_owner=true&description_lines_count=3&disable_animations=false&theme=dark_github_repocard)](https://github.com/LKAAA/GameOfTerritory)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LKAAA&repo=rmoy190%2FUNCC_GameJam&description_lines_count=3&disable_animations=false&theme=dark_github_repocard)](https://github.com/rmoy190/UNCC_GameJam)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LKAAA&repo=LKAAA%2FYahtzeeSimulator&description_lines_count=3&disable_animations=false&theme=dark_github_repocard)](https://github.com/LKAAA/YahtzeeSimulator)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LKAAA&repo=LKAAA%2FTextBasedAdventureGame&description_lines_count=3&disable_animations=false&theme=dark_github_repocard)](https://github.com/LKAAA/TextBasedAdventureGame)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LKAAA&repo=EthanTBF%2FEnterTheDrag-Inn&description_lines_count=3&disable_animations=false&theme=dark_github_repocard)](https://github.com/EthanTBF/EnterTheDrag-Inn)
 
 # Hey, I'm Hayes Bridges! 👋
 
