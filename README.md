@@ -54,7 +54,7 @@ Currently working toward a career in **video game development** while continuing
 
 ## 🎮 Featured Projects
 
-### [Game of Territory](https://github.com/LKAAA/GameOfTerritory)
+### [The Game of Territory](https://github.com/LKAAA/GameOfTerritory)
 
 **Unreal Engine 5 | Blueprints | Git | Individual Project**
 
